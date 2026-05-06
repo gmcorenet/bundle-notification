@@ -1,0 +1,23 @@
+notification:
+  from_email: no-reply@gmcore.net
+  from_name: GMCore Engine
+  admin_email: admin@gmcore.net
+  channels:
+    email:
+      dsn: smtp://localhost:25
+    slack:
+      webhook_url: null
+      default_channel: general
+    telegram:
+      bot_token: null
+      default_chat_id: null
+    push:
+      enabled: false
+  templates:
+    directory: templates/notifications
+    engine: go
+  queue:
+    enabled: true
+    batch_size: 20
+    retry_attempts: 3
+    retry_delay_ms: 5000

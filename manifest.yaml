@@ -1,0 +1,30 @@
+name: notification-bundle
+package: gmcore/notification-bundle
+module: github.com/gmcorenet/bundle-notification
+version: 0.1.0
+description: GMCore notification bundle with multi-channel support (Email, Slack, Telegram, Push)
+author:
+  name: Ignacio Perez
+  email: ipforner@gmail.com
+license: MIT
+provides:
+  - notifications
+  - email-channel
+  - slack-channel
+  - telegram-channel
+  - push-channel
+  - batch-sending
+requires:
+  go: ">=1.26"
+  sdk:
+    - gmcore-bundle
+    - gmcore-mailer
+    - gmcore-notifier
+    - gmcore-messenger
+    - gmcore-templating
+bootstrap:
+  import: "github.com/gmcorenet/bundle-notification"
+recipe:
+  file: recipe.yaml
+install:
+  config: config/packages
