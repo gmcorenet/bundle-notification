@@ -3,7 +3,7 @@ package notification
 import (
 	"context"
 
-	gmcore_bundle "github.com/gmcorenet/sdk/gmcore-bundle"
+	gmcore_bundle "github.com/gmcorenet/sdk-gmcore-bundle"
 )
 
 func init() {
